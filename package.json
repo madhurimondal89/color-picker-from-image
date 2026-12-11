@@ -1,0 +1,10 @@
+{
+  "name": "color-picker-from-image",
+  "version": "1.0.0",
+  "description": "A 100% client-side Color Picker from Image web app with live magnifier, dominant palette extraction, WCAG contrast, and CSS/Tailwind/PNG export.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

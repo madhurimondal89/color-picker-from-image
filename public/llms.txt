@@ -1,0 +1,21 @@
+# Color Picker Pro (ImageCompress.in)
+
+> Free, 100% client-side online color picker from image running directly in your browser. Pick exact pixel colors with a live magnifier loupe, zoom up to 800%, extract dominant palettes with K-Means clustering, check WCAG contrast, and export CSS, Tailwind, JSON, SVG, and PNG swatch cards with zero server uploads.
+
+## Overview
+
+- [Color Picker Pro](https://color-picker.imagecompress.in/): Main browser-based color picker and palette extractor supporting JPEG, PNG, WebP, GIF, BMP, SVG, AVIF, clipboard paste (`Ctrl+V`), and CORS-enabled direct image URLs.
+- [Color Formats & Palette Guide](https://color-picker.imagecompress.in/guide): Complete reference covering HEX, RGB, RGBA, HSL, HSV/HSB, OKLCH, CMYK, pixel sampling (`1x1`, `3x3`, `5x5`), K-Means palette extraction, color harmonies, and WCAG AA/AAA contrast ratios.
+- [ImageCompress.in Suite](https://www.imagecompress.in/): Companion privacy-first browser tools including Image Compressor, Image to PDF, Convert to JPG, Convert from JPG, and Image Editor.
+
+## Key Capabilities
+
+- **100% Client-Side Privacy**: All image decoding, pixel reading, palette clustering, and PNG/SVG export happen locally via the HTML5 Canvas API—images never leave the user's device or touch a server.
+- **Precision Eyedropper & Zoom**: Live 11x11 pixel magnifier loupe, `1x1` / `3x3` / `5x5` pixel averaging, `100%–800%` canvas zoom & pan, and native Screen EyeDropper API support in Chromium browsers.
+- **Complete Color Formats**: Instant conversion to HEX, RGB, RGBA, HSL, HSV, OKLCH, CMYK, and CSS custom properties.
+- **Dominant Palette & Harmonies**: Client-side K-Means clustering (5, 6, 8, or 10 colors), 11-step `50–950` shade scales, Complementary/Analogous/Triadic/Split-Complementary harmonies, and WCAG 2.1 contrast badges.
+
+## Optional
+
+- [Sitemap](https://color-picker.imagecompress.in/sitemap.xml): XML sitemap for search engine and AI crawler discovery.
+- [Robots.txt](https://color-picker.imagecompress.in/robots.txt): Crawler rules welcoming search and AI answer engines.

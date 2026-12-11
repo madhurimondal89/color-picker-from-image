@@ -1,0 +1,22 @@
+# Allow all search engine and AI crawlers
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search & answer engine crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap location
+Sitemap: https://color-picker.imagecompress.in/sitemap.xml
