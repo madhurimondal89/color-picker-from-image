@@ -30,8 +30,7 @@ body {
 }
 
 .header-content {
-    width: 100%;
-    max-width: 100%;
+    max-width: 1120px;
     margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
@@ -256,15 +255,15 @@ body {
     justify-content: center;
     gap: var(--space-lg);
     width: 100%;
-    max-width: 100%;
-    margin: var(--space-lg) auto var(--space-2xl);
-    padding: 0 var(--space-lg);
+    max-width: 1200px;
+    margin: var(--space-xl) auto var(--space-2xl);
+    padding: 0 var(--space-md);
     flex-grow: 1;
 }
 
 .main-column {
     width: 100%;
-    max-width: 100%;
+    max-width: 960px;
     flex-grow: 1;
 }
 
@@ -506,8 +505,8 @@ body {
 .canvas-stage {
     position: relative;
     width: 100%;
-    min-height: 320px;
-    max-height: 580px;
+    min-height: 280px;
+    max-height: 480px;
     border-radius: var(--radius-input);
     overflow: hidden;
     display: flex;
@@ -537,7 +536,7 @@ body {
 #image-canvas {
     display: block;
     max-width: 100%;
-    max-height: 560px;
+    max-height: 460px;
     width: auto;
     height: auto;
     border-radius: 6px;
